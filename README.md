@@ -16,7 +16,7 @@
   CDI — Ingénieur Logiciel Embarqué  
   **Produit :** Sevenhugs Smart Remote
 
-- **2019–2024** — Xiaomi R&D France (Boulogne-Billancourt)  
+- **2019–2025** — Xiaomi R&D France (Boulogne-Billancourt)  
   CDI — Ingénieur Logiciel Embarqué  
   **Produit :** Xiaomi flagship smartphones  
   **Contribution :** Algorithmes de correction optique (ex : Mi 11 Ultra)
