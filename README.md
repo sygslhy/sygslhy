@@ -21,7 +21,7 @@
   **Produit :** Xiaomi flagship smartphones  
   **Contribution :** Algorithmes de correction optique (ex : Mi 11 Ultra)
 
-- **2014–2025** — Certificat: Computer vision & Machine learning  
+- **2024–2025** — Certificat: Computer vision & Machine learning  
   **Mathworks Computer Vision Engineer**: Classification des panneaux de signalisation.  
   **Machine Learning Embarqué**: Detection de mouvements. 
 
