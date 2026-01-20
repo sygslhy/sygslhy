@@ -1,16 +1,18 @@
-## Hi there 👋
+## Ingénieur Logiciel Embarqué 
 
-<!--
-**sygslhy/sygslhy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 Mon Parcours
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🕒 Timeline
+- 
+- **2020** – Début en développement logiciel  
+- **2021–2023** – Développeur Junior (Java, Python, C++)  
+- **2024–Aujourd'hui** – *Software Developer/Engineer* chez Siemens  
+  - CI/CD, intégration, architecture logicielle, outils embarqués
+
+
+### 🔧 Compétences Clés
+
+### 🎯 Centres d'inérêt
+
+
