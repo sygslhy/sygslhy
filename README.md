@@ -1,18 +1,66 @@
-## Ingénieur Logiciel Embarqué 
 
-## 👨‍💻 Mon Parcours
+## 👨‍💻 Ingénieur Logiciel Embarqué 
 
+## 🧭 Mon Parcours
 
 ### 🕒 Timeline
-- 
-- **2020** – Début en développement logiciel  
-- **2021–2023** – Développeur Junior (Java, Python, C++)  
-- **2024–Aujourd'hui** – *Software Developer/Engineer* chez Siemens  
-  - CI/CD, intégration, architecture logicielle, outils embarqués
+- **2012–2014** — ESIEE Paris (Noisy-le-Grand)  
+  *Spécialisation : Systèmes Embarqués*
 
+- **2014–2018** — DxO Labs (Boulogne-Billancourt)  
+  Stage de fin d'études puis CDI — Ingénieur Logiciel Embarqué  
+  **Produit :** DxO One Camera  
+  https://www.fnac.com/Appareil-Photo-Compact-DxO-One/a10091514/w-4
 
-### 🔧 Compétences Clés
+- **2018–2019** — Sevenhugs Labs (Paris)  
+  CDI — Ingénieur Logiciel Embarqué  
+  **Produit :** Sevenhugs Smart Remote
 
-### 🎯 Centres d'inérêt
+- **2019–2024** — Xiaomi R&D France (Boulogne-Billancourt)  
+  CDI — Ingénieur Logiciel Embarqué  
+  **Produit :** Xiaomi flagship smartphones  
+  **Contribution :** Algorithmes de correction optique (ex : Mi 11 Ultra)
+
+---
+
+## 🔧 Compétences Clés
+
+### 💻 Programmation
+- C/C++, Python, CUDA, Matlab
+
+### ⚙️ Systèmes Embarqués
+- ARM Cortex M4, Cortex A9  
+- ThreadX, Linux
+
+### 🛠️ Ingénierie Logicielle
+- Tests unitaires  
+- Tests automatisés  
+- CI/CD
+
+### 📸 Imaging & Machine Learning
+- Systèmes de caméra  
+- Classification d’images  
+- Détection d’objets  
+
+---
+
+## 🎯 Projets Open Source
+
+### 📷 Image Tools
+- **Python generic IO interfaces :**  
+  https://pypi.org/project/cxx-image-io/
+
+- **Image visualization tool :**  
+  https://pypi.org/project/display-image/
+
+### 🧹 Code Management
+- **Code formatter & linter :**  
+  https://pypi.org/project/lhy-formatter-linter/
+
+---
+
+## 🎵 Centres d’intérêt
+Basketball, Piano
+
 
 
